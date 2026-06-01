@@ -116,7 +116,7 @@ export default function MapView({ reports, onReportClick }: MapViewProps) {
             <span style="font-size:10px;padding:2px 8px;border-radius:99px;background:${isFixed ? "#22c55e20" : "#ef444420"};color:${isFixed ? "#22c55e" : "#ef4444"}">
               ${isFixed ? "✓ Fixed" : "● Open"}
             </span>
-            <span style="font-size:10px;color:#6b7280">${report.userId}</span>
+            <span style="font-size:10px;color:#6b7280">${report.profiles?.display_name ?? ""}</span>
           </div>
         </div>
       `);

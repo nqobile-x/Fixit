@@ -9,6 +9,9 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@supabase/ssr": "^0.10.3",
+    "@supabase/supabase-js": "^2.106.2",
     "leaflet": "^1.9.4",
     "next": "14.2.21",
     "react": "^18.3.1",
